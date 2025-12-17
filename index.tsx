@@ -1,6 +1,10 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App';
+import { initSpeedInsights } from './lib/speedInsights';
+
+// Initialize Vercel Speed Insights
+initSpeedInsights();
 
 const rootElement = document.getElementById('root');
 if (!rootElement) {
