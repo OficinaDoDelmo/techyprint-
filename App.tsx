@@ -1,4 +1,5 @@
 import React, { useState, useMemo, useEffect } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import ProductCard from './components/ProductCard';
@@ -472,6 +473,8 @@ const App: React.FC = () => {
             onToggle={() => setIsChatOpen(!isChatOpen)} 
             currentUser={currentUser}
         />
+        
+        <SpeedInsights />
       </div>
     </div>
   );
